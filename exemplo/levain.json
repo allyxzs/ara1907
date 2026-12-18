@@ -1,0 +1,10 @@
+{
+  "starter_g": 50,
+  "ratio_flour": 2,
+  "ratio_water": 2,
+  "temp_c": 24,
+  "feed_at": "08:00",
+  "bake_at": "18:00",
+  "observed_rise_pct": 180,
+  "hours_since_feed": 5
+}
